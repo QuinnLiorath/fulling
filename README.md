@@ -114,3 +114,10 @@ Before installing fulling, make sure you have the following:
 | Git | 2.40+ | For cloning submodules |
 
 Check versions: `java -version`, `mvn -v`, `git --version`
+
+
+## 🏢 Internal Open Source
+This project is for internal use only.
+External distribution and commercial use are forbidden.
+## 📮 Contact
+Reach maintainer for access and support.
