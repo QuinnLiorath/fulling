@@ -101,3 +101,16 @@ disabled until their complete legacy configuration is present.
 Follow [docs/vercel-deployment.md](./docs/vercel-deployment.md) for the complete
 project setup, zero-configuration behavior, verification steps, and rollback
 procedure.
+
+
+## Prerequisites
+
+Before installing fulling, make sure you have the following:
+
+| Tool | Version | Notes |
+|------|---------|-------|
+| Java | 21+ | LTS recommended |
+| Maven | 3.9+ | Or Gradle 8.x |
+| Git | 2.40+ | For cloning submodules |
+
+Check versions: `java -version`, `mvn -v`, `git --version`
