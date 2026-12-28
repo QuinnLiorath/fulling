@@ -121,3 +121,12 @@ This project is for internal use only.
 External distribution and commercial use are forbidden.
 ## 📮 Contact
 Reach maintainer for access and support.
+
+
+## ⚠️ Disclaimer
+This project is for educational and security research only.
+You must comply with all applicable laws and terms of service.
+Unauthorized access to systems is strictly prohibited.
+The author assumes no liability for misuse.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
