@@ -130,3 +130,13 @@ Unauthorized access to systems is strictly prohibited.
 The author assumes no liability for misuse.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Self Hosting
+You may deploy this stack on your own infrastructure.
+Commercial usage is allowed under the license terms.
+## Support Channels
+- Bug reports → Issues
+- Deployment questions → Discussions
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
